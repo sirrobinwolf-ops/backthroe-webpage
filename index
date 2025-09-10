@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Backthroe — keinen bock auf Metal</title>
+
+  <!-- Akhand Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Akhand:wght@400;600;800&display=swap" rel="stylesheet">
+  <!-- Podium Font Ersatz -->
+  <link href="https://fonts.googleapis.com/css2?family=Podkova:wght@600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0b0b0b;
+      --muted:#9b9b9b;
+      --max-width:1100px;
+      --gap:20px;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:"Akhand", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:#fff;
+      line-height:1.3;
+    }
+    a{color:inherit; text-decoration:none}
+    img{max-width:100%; height:auto; display:block}
+
+    header.site-header{
+      position:sticky;
+      top:0;
+      z-index:40;
+      backdrop-filter: blur(6px);
+      background:linear-gradient(180deg, rgba(11,11,11,0.85), rgba(11,11,11,0.6));
+    }
+    .nav-row{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:14px 22px;
+      max-width:var(--max-width);
+      margin:0 auto;
+    }
+    .brand{
+      font-family:"Podkova", serif;
+      font-weight:800;
+      letter-spacing:1px;
+      font-size:22px;
+    }
+    nav.primary{
+      display:flex;
+      gap:16px;
+      align-items:center;
+    }
+    nav.primary a{
+      font-weight:600;
+      text-transform:uppercase;
+      font-size:13px;
+      opacity:0.9;
+      padding:4px 4px;
+    }
+
+    .hero{
+      position:relative;
+      width:100%;
+      min-height:55vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      margin-bottom:var(--gap);
+    }
+    .hero img{
+      width:100%;
+      height:55vh;
+      object-fit:cover;
+    }
+    .hero .hero-content{
+      position:absolute;
+      top:50%;
+      left:50%;
+      transform:translate(-50%, -50%);
+      text-align:center;
+      background:rgba(0,0,0,0.45);
+      padding:14px 20px;
+      border-radius:10px;
+      backdrop-filter:blur(4px);
+      max-width:760px;
+    }
+    .hero h1{
+      margin:0 0 4px 0;
+      font-size:34px;
+      font-weight:800;
+      letter-spacing:1px;
+    }
+    .hero p.lead{
+      margin:0;
+      font-size:15px;
+      color:var(--muted);
+    }
+
+    section{
+      padding:20px 0;
+      border-top:1px solid rgba(255,255,255,0.02);
+    }
+    .section-inner{
+      max-width:var(--max-width);
+      margin:0 auto;
+      display:grid;
+      gap:var(--gap);
+      padding:0 20px;
+    }
+
+    footer{
+      padding:20px 0 40px 0;
+      color:var(--muted);
+      font-size:14px;
+    }
+    .impressum{line-height:1.2}
+    .impressum p{margin:0 0 4px 0}
+
+    .social-links{
+      display:flex;
+      flex-wrap:wrap;
+      gap:14px;
+      font-size:15px;
+    }
+    .social-links a{
+      font-weight:600;
+      opacity:0.85;
+    }
+    .social-links a:hover{opacity:1; color:#fff}
+  </style>
+</head>
+<body>
+  <!-- Sticky header -->
+  <header class="site-header">
+    <div class="nav-row">
+      <div class="brand">BACKTHROE</div>
+      <nav class="primary">
+        <a href="#about">Über uns</a>
+        <a href="#play">Play Music</a>
+        <a href="#download">Download Logo</a>
+        <a href="#socials">Socials</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <img src="https://drive.google.com/drive/u/0/folders/1YjJrYl321EgwS2VnWkPoDpx2v-3g6XY3" alt="Headerbild Platzhalter">
+      <div class="hero-content">
+        <h1>Backthroe — keinen bock auf Metal</h1>
+        <p class="lead">Schnörkelloser Hardcore-Punk aus Nürnberg. Debüt-Single „Wedge“ (05.09.), EP „Visions of Acting“ (10.10.).</p>
+      </div>
+    </section>
+
+    <!-- Über uns -->
+    <section id="about">
+      <div class="section-inner">
+        <h2>Über uns</h2>
+        <p><strong>....keinen bock auf Metal</strong><br>
+        Backthroe aus Nürnberg liefern schnörkellosen Hardcore-Punk mit melodischer Schlagseite – inspiriert vom Youth Crew der 90er und getragen von gesellschaftskritischen Texten. Gegründet 2024, sind sie jetzt reif für die Bühne. Ihre Debüt-Single „Wedge“ ist am 05.09. erschienen, gefolgt von der EP „Visions of Acting“ am 10.10.</p>
+        <p>Mit 8 Songs in 25 Minuten Live-Set machen die drei Musiker klar, dass sie noch eine Rechnung mit der Welt offen haben. Und diese wird beglichen mit purer Spielfreude und Hingabe.</p>
+        <p>Wer bei den kurzen, geradlinigen Songs an Genre-Veteranen wie Battery, Gorilla Biscuits, Uniform Choice oder Ignite denkt, liegt völlig richtig.</p>
+        <p><em>"… als wäre ein Kegelabend mit Champion und Have Heart eskaliert.“ — Sascha (Ex-End Of Nothing, Sad And Done)</em></p>
+      </div>
+    </section>
+
+    <!-- Play Music -->
+    <section id="play">
+      <div class="section-inner">
+        <h2>Play Music</h2>
+        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6NCjNw6TYPYxb15jA5WZTK?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <!-- Download Logo -->
+    <section id="download">
+      <div class="section-inner">
+        <h2>Download Logo</h2>
+        <p>Logo Download Platzhalter</p>
+      </div>
+    </section>
+
+    <!-- Socials -->
+    <section id="socials">
+      <div class="section-inner">
+        <h2>Socials</h2>
+        <div class="social-links">
+          <a href="https://backthroe.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a>
+          <a href="https://instagram.com/backthroe" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://youtube.com/backthroe" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://open.spotify.com/intl-de/artist/1yQEea6UxZJExqmv0E8IM7?si=HdTBfOqCRG-MiAwm-gFVHA" target="_blank" rel="noopener">Spotify</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impressum -->
+    <footer id="impressum">
+      <div class="section-inner">
+        <h2>Impressum</h2>
+        <div class="impressum">
+          <p>Metalschool<br>Sascha Pratnekar<br>Lechstraße 24<br>90451 Nürnberg</p>
+          <p>Kontakt: <a href="mailto:backthroe@gmail.com">backthroe@gmail.com</a></p>
+        </div>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
